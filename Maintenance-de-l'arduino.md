@@ -1,3 +1,4 @@
+![Photo du dessus de l'arduino Uno R3](https://dl.dropboxusercontent.com/u/41771140/Image-climso-auto/arduino.jpg)
 # L'arduino a t-il un problème ?
 
 L'arduino est bien branché, LED _ON_ est allumée sur le dessus du micro-contrôleur, mais impossible de le faire fonctionner :
@@ -79,6 +80,8 @@ Si l'un des messages pré-cités n'apparait pas, alors l'arduino a un problème.
 L'opération nécessite [Arduino IDE](http://arduino.cc/en/Main/Software) et le fichier [`arduino.ino`](http://gist.github.com/mael65/b2b2e67395e6c45ad814)
 
 Le fichier `arduino.ino` devrait s'ouvrir avec l'Arduino IDE. Appuyez ensuite sur le bouton _Téléverser_. Réessayez ensuite les étapes précédentes.
+
+Si, après cette étape, l'arduino ne semble toujours pas avoir un comportement compréhensible, il faudra essayer sur un autre ordinateur puis éventuellement changer l'arduino. Le modèle que nous avions acheté était l'_Arduino Uno R3_.
 
 # Comportements de l'arduino
 ## Note sur la LED 13 "L"
