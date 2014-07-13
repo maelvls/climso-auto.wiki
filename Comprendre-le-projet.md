@@ -1,5 +1,4 @@
 # Le système climso-auto
-[Site du système CLIMSO](http://www.climso.fr/index.php/fr/climso/le-projet) pour comprendre le contexte du projet vis à vis des équipements CLIMSO.
 
 ## Schéma du système climso-auto
 ![Schéma simplifié du système](https://dl.dropboxusercontent.com/u/41771140/Image-climso-auto/arch-materielle.jpg)
@@ -24,3 +23,6 @@ Rendre ce _repositionnement précis_ automatique permettra donc de simplifier le
 
 # Aperçu du logiciel climso-auto
 ![Screeshot du logiciel, version 1.1](https://dl.dropboxusercontent.com/u/41771140/Image-climso-auto/screenshot.jpg)
+
+#1 En savoir plus
+[Site du système CLIMSO](http://www.climso.fr/index.php/fr/climso/le-projet) pour comprendre le contexte du projet vis à vis des équipements CLIMSO.
