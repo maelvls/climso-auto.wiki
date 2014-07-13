@@ -1,4 +1,4 @@
-# Eclipse, Xcode, Git et outils pour le projet
+# Eclipse, Xcode ou QtCreator
 
 ### Ouvrir ce projet _autotools_ (Makefile.am, configure.ac...) avec QtCreator
 Il faut aller dans Aide > Plugins > et cocher AutotoolsProjectManager.
