@@ -1,4 +1,9 @@
-# Le système climso-auto
+Bienvenue dans les pages wiki du projet climso-auto. Ces pages sont destinées à la compréhension et à la maintenance. Les différentes pages sont listées dans `Pages` sur la droite.
+
+# Les pages de wiki
+À droite de cette page d'accueil, vous trouverez différentes sections expliquant le projet.
+
+# Introduction au projet climso-auto
 
 ## Schéma du système climso-auto
 ![Schéma simplifié du système](https://dl.dropboxusercontent.com/u/41771140/Image-climso-auto/arch-materielle.jpg)
