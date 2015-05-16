@@ -77,7 +77,7 @@ Si l'un des messages pré-cités n'apparait pas, alors l'arduino a un problème.
 
 # Réinitialiser le micro-programme de l'arduino
 
-L'opération nécessite [Arduino IDE](http://arduino.cc/en/Main/Software) et le fichier [`arduino.ino`](http://gist.github.com/mael65/b2b2e67395e6c45ad814)
+L'opération nécessite [Arduino IDE](http://arduino.cc/en/Main/Software) et le fichier [`arduino.ino`](http://gist.github.com/maelvalais/b2b2e67395e6c45ad814)
 
 Le fichier `arduino.ino` devrait s'ouvrir avec l'Arduino IDE. Appuyez ensuite sur le bouton _Téléverser_. Réessayez ensuite les étapes précédentes.
 
